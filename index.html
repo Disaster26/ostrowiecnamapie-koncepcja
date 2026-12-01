@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Ostrowiec na mapie - wiadomości z Ostrowca Świętokrzyskiego</title>
+<meta name="description" content="Wiadomości, fotorelacje i filmy z Ostrowca Świętokrzyskiego i okolic. Każdy wpis z miejscem na mapie.">
+<link rel="canonical" href="https://ostrowiecnamapie.pl/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" href="img/kolegiata-1024.webp" imagesrcset="img/kolegiata-640.webp 640w, img/kolegiata-1024.webp 1024w, img/kolegiata-1600.webp 1600w, img/kolegiata-2000.webp 2000w, img/kolegiata-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/figtree-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/figtree-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--graf:#45525A;--graf-d:#2B343A;--graf-dd:#1D2428;--lime:#74E028;--lime-d:#3E8A10;--pin:#F5C400;--szary:#EEF2F4;--linia:#D9E0E4;--tekst:#1D2428;--tekst2:#4E5B63}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tekst);font:17px/1.6 "Figtree",system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;font-stretch:80%;line-height:1.05;margin:0;letter-spacing:-.01em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+/* pinezka - znak przewodni: dach z logo Działek na mapie wpisany w pinezkę */
+svg[style*="F5C400"]{--d2:#45525A}
+.pin{display:inline-block;width:.95em;height:1.25em;flex:none}
+/* naglowek */
+.top{position:absolute;inset:0 0 auto 0;z-index:20;color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:30px;height:40px}
+.logo b{font:800 24px/1 "Archivo",sans-serif;font-stretch:78%;letter-spacing:-.01em}
+.logo b span{color:var(--lime)}
+.menu{display:flex;gap:26px;font-weight:600;font-size:16px}
+.menu a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover,.menu a[aria-current]{border-color:var(--lime)}
+.burger{display:none;background:none;border:0;color:#fff;width:44px;height:44px;padding:10px;cursor:pointer}
+.burger i{display:block;height:2px;background:currentColor;margin:6px 0}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:var(--graf-dd)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,24,28,.86) 0,rgba(18,24,28,.8) 30%,rgba(18,24,28,.66) 52%,rgba(18,24,28,.22) 80%,rgba(18,24,28,.05) 100%),linear-gradient(180deg,rgba(18,24,28,.55) 0,rgba(18,24,28,0) 22%,rgba(18,24,28,0) 55%,rgba(18,24,28,.75) 100%)}
+@media (max-width:760px){.hero:after{background:linear-gradient(180deg,rgba(18,24,28,.6) 0,rgba(18,24,28,.25) 22%,rgba(18,24,28,.72) 48%,rgba(18,24,28,.9) 100%)}}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:110px;padding-bottom:clamp(36px,7vh,80px)}
+.hero h1{font-size:clamp(40px,6.4vw,92px);font-weight:800;max-width:13ch;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{font-size:clamp(17px,1.5vw,21px);max-width:44ch;margin:18px 0 0;color:#E6ECEF}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;font:700 17px/1 "Figtree",sans-serif;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:active{transform:translateY(1px)}
+.btn-l{background:var(--lime);color:var(--graf-dd)}
+.btn-l:hover{background:#86ea3f}
+.btn-o{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-o:hover{background:rgba(255,255,255,.12)}
+.btn .pin{width:14px;height:19px}
+.hero-pas{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.28);font-size:15px;color:#D5DEE3}
+.hero-pas b{color:#fff}
+/* sekcje */
+section{padding:clamp(64px,9vw,120px) 0}
+.szary{background:var(--szary)}
+.naglowek{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:34px;flex-wrap:wrap}
+.naglowek h2{font-size:clamp(34px,4.4vw,60px);font-weight:800;max-width:18ch}
+.naglowek p{margin:0;max-width:46ch;color:var(--tekst2)}
+.uwaga{font-size:14px;color:var(--tekst2);border-left:3px solid var(--pin);padding:2px 0 2px 12px;margin:-14px 0 30px}
+/* wiadomosci */
+.news{display:grid;grid-template-columns:1.35fr 1fr;gap:28px}
+.lead{position:relative;display:block;text-decoration:none;color:#fff;min-height:520px;overflow:hidden;background:var(--graf-dd)}
+.lead img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lead:hover img{transform:scale(1.03)}
+.lead:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,24,28,0) 15%,rgba(18,24,28,.72) 48%,rgba(18,24,28,.95) 100%)}
+.lead .tresc{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:30px}
+.lead h3{font-size:clamp(28px,3vw,42px);font-weight:800;margin:12px 0 10px;max-width:20ch}
+.lead p{margin:0;color:#DCE4E8;max-width:52ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;font-weight:600}
+.kat{background:var(--lime);color:var(--graf-dd);padding:4px 10px;font-weight:700;font-size:13px}
+.miejsce{display:inline-flex;align-items:center;gap:6px}
+.miejsce .pin{width:11px;height:15px}
+.lista{display:grid;gap:22px;align-content:start}
+.wpis{display:grid;grid-template-columns:150px 1fr;gap:16px;text-decoration:none;padding-bottom:22px;border-bottom:1px solid var(--linia)}
+.wpis:last-child{border-bottom:0;padding-bottom:0}
+.wpis img{width:150px;height:110px;object-fit:cover}
+.wpis h3{font-size:22px;font-weight:750;margin:8px 0 0}
+.wpis:hover h3{text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:3px;text-underline-offset:4px}
+.wpis .meta{color:var(--tekst2)}
+.wpis .kat{background:var(--szary)}
+/* mapa */
+.mapa-box{display:grid;grid-template-columns:1fr 360px;border:1px solid var(--linia);background:#fff}
+#mapa{height:560px;background:#DDE4E8;position:relative}
+#mapa .zaslepka{position:absolute;inset:0;display:grid;place-items:center;color:var(--tekst2);font-weight:600}
+.punkty{list-style:none;margin:0;padding:0;border-left:1px solid var(--linia);max-height:560px;overflow:auto}
+.punkty li{border-bottom:1px solid var(--linia)}
+.punkty button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:22px 1fr;gap:12px;width:100%;padding:18px 20px;cursor:pointer}
+.punkty button:hover,.punkty button.akt{background:var(--szary)}
+.punkty button:focus-visible{outline:2px solid var(--graf);outline-offset:-2px}
+.punkty .pin{width:20px;height:27px;margin-top:2px}
+.punkty b{display:block;font:750 18px/1.2 "Archivo",sans-serif;font-stretch:85%}
+.punkty small{display:block;color:var(--tekst2);font-size:14px;margin-top:4px}
+.legenda{display:flex;gap:22px;flex-wrap:wrap;margin-top:16px;font-size:15px;color:var(--tekst2)}
+.legenda span{display:inline-flex;align-items:center;gap:8px}
+.legenda .pin{width:14px;height:19px}
+.leaflet-container{font-family:"Figtree",sans-serif}
+.znacznik{background:none;border:0}
+.leaflet-popup-content{margin:12px 14px;font-size:15px;line-height:1.4}
+.leaflet-popup-content b{font-family:"Archivo",sans-serif;font-size:17px}
+/* filmy */
+.filmy{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.film{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;background:var(--graf-dd);cursor:pointer;overflow:hidden}
+.film img{width:100%;height:100%;object-fit:cover;opacity:.88;transition:opacity .2s,transform .5s}
+.film:hover img{opacity:1;transform:scale(1.02)}
+.film .play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;background:var(--lime);display:grid;place-items:center}
+.film .play:after{content:"";border-left:24px solid var(--graf-dd);border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
+.film iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.film-opis h3{font-size:clamp(28px,3vw,40px);font-weight:800;margin:14px 0 14px}
+.film-opis p{color:var(--tekst2);margin:0 0 14px}
+.kroki{counter-reset:k;list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.kroki li{counter-increment:k;display:grid;grid-template-columns:42px 1fr;align-items:baseline}
+.kroki li:before{content:counter(k,decimal-leading-zero);font:800 22px/1 "Archivo",sans-serif;color:var(--lime-d)}
+/* fotorelacja */
+.galeria{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;cursor:grab}
+.galeria figure{flex:0 0 min(78vw,520px);margin:0;scroll-snap-align:start}
+.galeria img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;pointer-events:none;user-select:none}
+.galeria figcaption{font-size:14px;color:var(--tekst2);margin-top:8px}
+/* nieruchomosci */
+.ciemna{background:var(--graf-dd);color:#fff}
+.ciemna .naglowek p{color:#B9C5CC}
+.dach{display:block;width:84px;height:30px;margin-bottom:22px}
+.oferty{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.oferta{display:block;text-decoration:none;background:var(--graf-d);transition:transform .2s}
+.oferta:hover{transform:translateY(-3px)}
+.oferta img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.oferta div{padding:20px 22px 24px}
+.oferta h3{font-size:24px;font-weight:750;margin:0 0 10px}
+.oferta .cena{font:800 28px/1 "Archivo",sans-serif;color:var(--lime)}
+.oferta small{display:block;color:#B9C5CC;margin-top:8px;font-size:15px}
+.ciemna .btn-o{margin-top:34px}
+/* zglos */
+.zglos{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.zglos h2{font-size:clamp(32px,4vw,54px);font-weight:800}
+.zglos p{color:var(--tekst2);max-width:50ch}
+.tel{display:block;font:800 clamp(34px,4.6vw,58px)/1 "Archivo",sans-serif;font-stretch:80%;text-decoration:none;margin:10px 0 6px}
+.tel:hover{color:var(--lime-d)}
+/* stopka */
+footer{background:var(--graf);color:#D3DCE1;padding:54px 0 26px;font-size:15px}
+.st{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h3{font-size:18px;color:#fff;margin-bottom:12px;font-stretch:90%}
+footer a{text-decoration:none}
+footer a:hover{color:#fff;text-decoration:underline}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.st-dol{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;border-top:1px solid rgba(255,255,255,.18);margin-top:34px;padding-top:20px}
+.zrodla{font-size:12.5px;color:#AEBAC1;margin-top:16px;line-height:1.5}
+.zrodla a{text-decoration:underline}
+/* cookies */
+.cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:560px;background:#fff;color:var(--tekst);border:1px solid var(--linia);box-shadow:0 10px 30px rgba(0,0,0,.18);padding:14px 16px;display:flex;gap:12px;align-items:center;font-size:14px}
+.cookies[hidden]{display:none}
+.cookies p{margin:0;flex:1 1 220px}
+.cookies{flex-wrap:wrap}
+.cookies button{border:0;background:var(--graf);color:#fff;font:700 14px "Figtree",sans-serif;padding:10px 14px;cursor:pointer}
+.cookies button+button{background:var(--szary);color:var(--tekst)}
+@media (max-width:980px){
+ .news,.filmy,.zglos{grid-template-columns:1fr}
+ .mapa-box{grid-template-columns:1fr}
+ .punkty{border-left:0;border-top:1px solid var(--linia);max-height:none}
+ #mapa{height:420px}
+ .oferty{grid-template-columns:1fr 1fr}
+ .oferty .oferta:nth-child(3){display:none}
+}
+@media (max-width:760px){
+ .menu{display:none;position:absolute;top:70px;left:12px;right:12px;flex-direction:column;gap:0;background:#fff;color:var(--tekst);padding:8px 18px;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+ .menu a{padding:14px 0;border-bottom:1px solid var(--linia)}
+ .menu a:last-child{border-bottom:0}
+ .menu.otw{display:flex}
+ .burger{display:block}
+ .top .wrap{height:66px}
+ .logo b{font-size:21px}
+ .lead{min-height:420px}
+ .lead .tresc{padding:22px}
+ .wpis{grid-template-columns:110px 1fr;gap:14px}
+ .wpis img{width:110px;height:92px}
+ .wpis h3{font-size:19px}
+ .oferty{grid-template-columns:1fr}
+ .oferty .oferta:nth-child(3){display:block}
+ .st{grid-template-columns:1fr 1fr}
+ .st>div:first-child{grid-column:1/-1}
+ .hero .wrap{padding-top:92px}
+ .hero-pas{gap:8px 18px;margin-top:24px;font-size:14px}
+}
+@media (max-width:760px) and (max-height:700px){
+ .hero h1{font-size:36px}
+ .hero p{font-size:16px;margin-top:12px}
+ .cta{margin-top:24px}
+ .btn{min-height:48px;padding:0 18px;font-size:16px}
+ .hero-pas{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style>
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="pin" viewBox="0 0 30 40"><path d="M15 0C6.7 0 0 6.6 0 14.8 0 25.5 15 40 15 40s15-14.5 15-25.2C30 6.6 23.3 0 15 0z" fill="currentColor"/><path d="M5.6 20.5 12.6 7.6h4.6l-7 12.9z" fill="var(--d1,#fff)"/><path d="m17.6 7.6 7.2 12.2h-4.6l-4.8-8.1z" fill="var(--d2,#74E028)"/></symbol>
+ </defs>
+</svg>
+
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#" aria-label="Ostrowiec na mapie - strona główna">
+   <svg viewBox="0 0 30 40" style="color:#fff;--d1:#45525A;--d2:#5CC21A"><use href="#pin"/></svg>
+   <b>Ostrowiec <span>na mapie</span></b>
+  </a>
+  <nav class="menu" id="menu" aria-label="Menu główne">
+   <a href="#wiadomosci" aria-current="page">Wiadomości</a>
+   <a href="#mapa-zdarzen">Mapa</a>
+   <a href="#filmy">Filmy</a>
+   <a href="#nieruchomosci">Nieruchomości</a>
+   <a href="#zglos">Zgłoś temat</a>
+  </nav>
+  <button class="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+ </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+ <img src="img/kolegiata-1024.webp" srcset="img/kolegiata-640.webp 640w, img/kolegiata-1024.webp 1024w, img/kolegiata-1600.webp 1600w, img/kolegiata-2000.webp 2000w, img/kolegiata-2560.webp 2560w" sizes="100vw" width="1600" height="1063" alt="Kolegiata św. Michała Archanioła w Ostrowcu Świętokrzyskim" fetchpriority="high">
+ <div class="wrap">
+  <h1>Wiadomości z Ostrowca, <em>każda z miejscem na mapie</em></h1>
+  <p>Relacje, zdjęcia i filmy z Ostrowca Świętokrzyskiego i okolic. Przy każdym wpisie pinezka: od razu widać, gdzie to się dzieje.</p>
+  <div class="cta">
+   <a class="btn btn-l" href="#wiadomosci">Najnowsze wiadomości</a>
+   <a class="btn btn-o" href="#mapa-zdarzen"><svg class="pin" style="color:#F5C400"><use href="#pin"/></svg>Mapa zdarzeń</a>
+  </div>
+  <div class="hero-pas"><span><b>Ostrowiec Świętokrzyski</b> i powiat ostrowiecki</span><span>Fotorelacje i filmy z YouTube</span><span>Zgłoś temat: <b>730 161 414</b></span></div>
+ </div>
+</section>
+
+<section id="wiadomosci">
+ <div class="wrap">
+  <div class="naglowek">
+   <h2>Najnowsze z miasta</h2>
+   <p>Wpisy dodaje się w prostym panelu: tytuł, tekst, zdjęcia albo link do filmu i jedno kliknięcie na mapie, gdzie to było.</p>
+  </div>
+  <p class="uwaga">Tytuły poniżej są przykładowe i pokazują układ. Docelowo w tym miejscu pojawiają się Pana relacje.</p>
+  <div class="news">
+   <a class="lead" href="#mapa-zdarzen" data-punkt="0">
+    <img src="img/kolegiata-1024.webp" srcset="img/kolegiata-640.webp 640w, img/kolegiata-1024.webp 1024w" sizes="(max-width:980px) 100vw, 700px" width="1024" height="680" loading="lazy" alt="Kolegiata św. Michała Archanioła w Ostrowcu Świętokrzyskim">
+    <div class="tresc">
+     <div class="meta"><span class="kat">Fotorelacja</span><span class="miejsce"><svg class="pin" style="color:#F5C400"><use href="#pin"/></svg>Kolegiata św. Michała</span></div>
+     <h3>Kolegiata św. Michała Archanioła z bliska</h3>
+     <p>Duża relacja ze zdjęciami: tekst, galeria i pinezka na mapie, którą czytelnik otwiera jednym kliknięciem.</p>
+    </div>
+   </a>
+   <div class="lista">
+    <a class="wpis" href="#mapa-zdarzen" data-punkt="1">
+     <img src="img/panorama-640.webp" width="640" height="271" loading="lazy" alt="Widok na Ostrowiec Świętokrzyski z pól w Bodzechowie">
+     <div><div class="meta"><span class="kat">Okolice</span><span class="miejsce"><svg class="pin" style="color:#45525A"><use href="#pin"/></svg>Bodzechów</span></div><h3>Panorama miasta z pól w Bodzechowie</h3></div>
+    </a>
+    <a class="wpis" href="#mapa-zdarzen" data-punkt="2">
+     <img src="img/sloneczne-640.webp" width="640" height="316" loading="lazy" alt="Osiedle Słoneczne w Ostrowcu Świętokrzyskim">
+     <div><div class="meta"><span class="kat">Osiedla</span><span class="miejsce"><svg class="pin" style="color:#45525A"><use href="#pin"/></svg>os. Słoneczne</span></div><h3>Osiedle Słoneczne: sprawy mieszkańców</h3></div>
+    </a>
+    <a class="wpis" href="#filmy" data-punkt="3">
+     <img src="img/szewna-640.webp" width="640" height="360" loading="lazy" alt="Szewna z lotu ptaka">
+     <div><div class="meta"><span class="kat">Film</span><span class="miejsce"><svg class="pin" style="color:#45525A"><use href="#pin"/></svg>Szewna</span></div><h3>Szewna z drona, film z YouTube</h3></div>
+    </a>
+    <a class="wpis" href="#wiadomosci">
+     <img src="img/pociag-640.webp" width="640" height="425" loading="lazy" alt="Pociąg na stacji Ostrowiec Świętokrzyski">
+     <div><div class="meta"><span class="kat">Komunikacja</span><span class="miejsce">cały powiat</span></div><h3>Pociągi przez Ostrowiec: co warto wiedzieć</h3></div>
+    </a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="mapa-zdarzen" class="szary">
+ <div class="wrap">
+  <div class="naglowek">
+   <h2>Mapa zdarzeń</h2>
+   <p>Mapa współpracuje z wpisami: każda relacja ma swoją pinezkę, a z pinezki przechodzi się prosto do tekstu. Najnowsze wpisy świecą na żółto.</p>
+  </div>
+  <div class="mapa-box">
+   <div id="mapa" role="region" aria-label="Mapa wpisów"><div class="zaslepka">Wczytywanie mapy...</div></div>
+   <ul class="punkty" id="punkty"></ul>
+  </div>
+  <div class="legenda"><span><svg class="pin" style="color:#F5C400"><use href="#pin"/></svg>nowy wpis</span><span><svg class="pin" style="color:#45525A"><use href="#pin"/></svg>wcześniejsze wpisy</span></div>
+ </div>
+</section>
+
+<section id="filmy">
+ <div class="wrap filmy">
+  <button class="film" type="button" data-yt="nOUQhC4tqUs" aria-label="Odtwórz film: Szewna z drona">
+   <img src="img/szewna-1024.webp" srcset="img/szewna-640.webp 640w, img/szewna-1024.webp 1024w, img/szewna-1600.webp 1600w" sizes="(max-width:980px) 100vw, 640px" width="1024" height="576" loading="lazy" alt="Szewna z lotu ptaka, okładka filmu">
+   <span class="play" aria-hidden="true"></span>
+  </button>
+  <div class="film-opis">
+   <div class="meta"><span class="kat">Film</span><span class="miejsce"><svg class="pin" style="color:#45525A"><use href="#pin"/></svg>Szewna, gm. Bodzechów</span></div>
+   <h3>Filmy z YouTube prosto we wpisie</h3>
+   <p>To Pana film z kanału YouTube, wstawiony w stronę. Odtwarzacz wczytuje się dopiero po kliknięciu, więc strona zostaje szybka także na telefonie.</p>
+   <ol class="kroki">
+    <li>Nagrywa Pan materiał i wrzuca go na YouTube.</li>
+    <li>W panelu wkleja Pan link do filmu i dopisuje kilka zdań.</li>
+    <li>Zaznacza Pan miejsce na mapie, wpis jest od razu na stronie.</li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="szary" style="padding-top:0;background:linear-gradient(#fff 0,#fff 0) top/100% 0 no-repeat,var(--szary)">
+ <div class="wrap" style="padding-top:clamp(64px,9vw,120px)">
+  <div class="naglowek">
+   <h2>Fotorelacje</h2>
+   <p>Galerie przesuwa się palcem albo myszą. Zdjęcia dodaje się do wpisu kilkoma kliknięciami, panel sam je zmniejsza.</p>
+  </div>
+  <div class="galeria" id="galeria">
+   <figure><img src="img/kolegiata-1024.webp" width="1024" height="680" loading="lazy" alt="Kolegiata św. Michała Archanioła"><figcaption>Kolegiata św. Michała Archanioła</figcaption></figure>
+   <figure><img src="img/mural-1024.webp" width="1024" height="530" loading="lazy" alt="Mural w Ostrowcu Świętokrzyskim"><figcaption>Mural w Ostrowcu</figcaption></figure>
+   <figure><img src="img/sloneczne-1024.webp" width="1024" height="506" loading="lazy" alt="Osiedle Słoneczne"><figcaption>Osiedle Słoneczne</figcaption></figure>
+   <figure><img src="img/dworzec-1024.webp" width="1024" height="522" loading="lazy" alt="Stacja kolejowa w Ostrowcu Świętokrzyskim"><figcaption>Stacja kolejowa</figcaption></figure>
+   <figure><img src="img/kosciol-1024.webp" width="1024" height="681" loading="lazy" alt="Kościół w Ostrowcu Świętokrzyskim"><figcaption>Ostrowiec, kościół</figcaption></figure>
+   <figure><img src="img/panorama-1024.webp" width="1024" height="433" loading="lazy" alt="Panorama Ostrowca z Bodzechowa"><figcaption>Panorama z Bodzechowa</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="nieruchomosci" class="ciemna">
+ <div class="wrap">
+  <svg class="dach" viewBox="0 0 84 30" aria-hidden="true"><path d="M0 30 22 0h14L14 30z" fill="#8A99A2"/><path d="M40 0h14l22 30H62z" fill="#74E028"/></svg>
+  <div class="naglowek">
+   <h2>Nieruchomości z okolicy</h2>
+   <p>Osobna zakładka dla Działek na mapie: sprawdzone działki z powiatu ostrowieckiego. Czytelnicy wiadomości trafiają prosto do ofert. Ceny i metraże z dzialkinamapie.pl (stan na 1.12.2026).</p>
+  </div>
+  <div class="oferty">
+   <a class="oferta" href="https://dzialkinamapie.pl/oferty/oferta/dzialka-w-miejscowosci-szewlp629_1732/" rel="noopener">
+    <img src="img/szewna-640.webp" width="640" height="360" loading="lazy" alt="Działka w Szewnie, widok z drona">
+    <div><h3>Szewna, ul. Dolna</h3><span class="cena">219 000 zł</span><small>9 600 m², w tym 3 650 m² z warunkami zabudowy</small></div>
+   </a>
+   <a class="oferta" href="https://dzialkinamapie.pl/oferty/oferta/atrakcyjna-dzialkalp542_1668/" rel="noopener">
+    <img src="img/marcinkowice-640.webp" width="640" height="360" loading="lazy" alt="Działka w Marcinkowicach z zaznaczonymi granicami">
+    <div><h3>Marcinkowice, 5 min od Opatowa</h3><span class="cena">170 000 zł</span><small>1 433 m²</small></div>
+   </a>
+   <a class="oferta" href="https://dzialkinamapie.pl/oferty/oferta/budowlana-dzialka-z-projektem-lp633_1741/" rel="noopener">
+    <img src="img/cmielow-640.webp" width="640" height="360" loading="lazy" alt="Działka budowlana w Ćmielowie">
+    <div><h3>Ćmielów, działka z projektem</h3><span class="cena">60 000 zł</span><small>404 m²</small></div>
+   </a>
+  </div>
+  <a class="btn btn-o" href="https://dzialkinamapie.pl/" rel="noopener">Wszystkie oferty Działek na mapie</a>
+ </div>
+</section>
+
+<section id="zglos">
+ <div class="wrap zglos">
+  <div>
+   <h2>Coś się dzieje w Ostrowcu? Daj znać.</h2>
+   <p>Zdjęcie, film z telefonu albo kilka słów o tym, co się wydarzyło. Najlepsze zgłoszenia trafiają na stronę i na mapę.</p>
+  </div>
+  <div>
+   <a class="tel" href="tel:+48730161414">730 161 414</a>
+   <p style="margin:0 0 18px">Telefon i WhatsApp</p>
+   <a class="btn btn-l" href="https://wa.me/48730161414" rel="noopener">Wyślij zdjęcie na WhatsApp</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="st">
+   <div>
+    <a class="logo" href="#" style="color:#fff"><svg viewBox="0 0 30 40" style="color:#fff;--d1:#45525A;--d2:#5CC21A;width:24px;height:32px"><use href="#pin"/></svg><b style="font-size:21px">Ostrowiec <span>na mapie</span></b></a>
+    <p style="max-width:40ch;margin:14px 0 0">Wiadomości, fotorelacje i filmy z Ostrowca Świętokrzyskiego i okolic.</p>
+   </div>
+   <div>
+    <h3>Działy</h3>
+    <ul><li><a href="#wiadomosci">Wiadomości</a></li><li><a href="#mapa-zdarzen">Mapa zdarzeń</a></li><li><a href="#filmy">Filmy</a></li><li><a href="#nieruchomosci">Nieruchomości</a></li></ul>
+   </div>
+   <div>
+    <h3>Kontakt</h3>
+    <ul><li><a href="tel:+48730161414">730 161 414</a></li><li><a href="https://dzialkinamapie.pl/" rel="noopener">dzialkinamapie.pl</a></li><li><a href="#">Polityka prywatności</a></li></ul>
+   </div>
+  </div>
+  <p class="zrodla">Zdjęcia miasta: Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:20120501_Ostrowiec_kolegiata_sw_Michala_2538.jpg" rel="noopener">Jakub Hałun</a> (CC BY-SA 3.0 i 4.0), <a href="https://commons.wikimedia.org/wiki/File:Ostrowiec_Swietokrzyski_-_Osiedle_Sloneczne.jpg" rel="noopener">Albert Choinka</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:EN63A-021,_Ostrowiec_%C5%9Awi%C4%99tokrzyski,_2016-05-09.jpg" rel="noopener">Phil Richards</a> (CC BY-SA 2.0). Zdjęcia działek: Działki na mapie. Mapa: dane OpenStreetMap.</p>
+  <div class="st-dol">
+   <span>&copy; 2026 Ostrowiec na mapie</span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=ostrowiecnamapie.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+
+<div class="cookies" id="cookies" hidden>
+ <p>Strona używa plików cookies do działania mapy i filmów. <a href="#">Więcej</a></p>
+ <button type="button" data-c="1">Akceptuję</button><button type="button" data-c="0">Tylko niezbędne</button>
+</div>
+<script>
+(function(){var c=document.getElementById('cookies');try{if(!localStorage.getItem('cz'))c.hidden=false}catch(e){c.hidden=false}
+c.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;try{localStorage.setItem('cz',b.dataset.c)}catch(e){}c.hidden=true})})();
+</script>
+<script defer>
+document.addEventListener('DOMContentLoaded',function(){
+ // menu mobilne
+ var bt=document.querySelector('.burger'),mn=document.getElementById('menu');
+ bt.addEventListener('click',function(){var o=mn.classList.toggle('otw');bt.setAttribute('aria-expanded',o)});
+ mn.addEventListener('click',function(e){if(e.target.tagName==='A'){mn.classList.remove('otw');bt.setAttribute('aria-expanded','false')}});
+ // film: fasada, odtwarzacz dopiero po kliknieciu
+ document.querySelectorAll('.film').forEach(function(f){f.addEventListener('click',function(){if(f.querySelector('iframe'))return;var i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+f.dataset.yt+'?autoplay=1&rel=0';i.allow='autoplay; encrypted-media; picture-in-picture';i.allowFullscreen=true;i.title='Film';f.appendChild(i)})});
+ // galeria: przeciaganie myszą
+ var g=document.getElementById('galeria'),dn=false,sx=0,sl=0;
+ g.addEventListener('mousedown',function(e){dn=true;sx=e.pageX;sl=g.scrollLeft;g.style.scrollSnapType='none';g.style.cursor='grabbing'});
+ window.addEventListener('mouseup',function(){if(!dn)return;dn=false;g.style.scrollSnapType='';g.style.cursor=''});
+ g.addEventListener('mousemove',function(e){if(dn){e.preventDefault();g.scrollLeft=sl-(e.pageX-sx)}});
+ // mapa
+ var P=[
+  {t:'Kolegiata św. Michała Archanioła z bliska',m:'Kolegiata, ul. Okólna',k:'Fotorelacja',ll:[50.9382,21.3882],nowy:true,h:'#wiadomosci'},
+  {t:'Panorama miasta z pól w Bodzechowie',m:'Bodzechów',k:'Okolice',ll:[50.9205,21.4300],h:'#wiadomosci'},
+  {t:'Osiedle Słoneczne: sprawy mieszkańców',m:'os. Słoneczne',k:'Osiedla',ll:[50.9423,21.3947],h:'#wiadomosci'},
+  {t:'Szewna z drona, film z YouTube',m:'Szewna, gm. Bodzechów',k:'Film',ll:[50.9164,21.3607],h:'#filmy'}
+ ];
+ var ul=document.getElementById('punkty');
+ P.forEach(function(p,i){var li=document.createElement('li');li.innerHTML='<button type="button" data-i="'+i+'"><svg class="pin" style="color:'+(p.nowy?'#F5C400':'#45525A')+'"><use href="#pin"/></svg><span><b>'+p.t+'</b><small>'+p.k+' &middot; '+p.m+'</small></span></button>';ul.appendChild(li)});
+ var mapa=null,zn=[];
+ function ikona(n){return L.divIcon({className:'znacznik',iconSize:[30,40],iconAnchor:[15,40],popupAnchor:[0,-36],html:'<svg width="30" height="40" style="color:'+(n?'#F5C400':'#45525A')+';filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))"><use href="#pin"/></svg>'})}
+ function pokaz(i){ul.querySelectorAll('button').forEach(function(b){b.classList.toggle('akt',+b.dataset.i===i)});if(mapa){mapa.flyTo(P[i].ll,15,{duration:.8});zn[i].openPopup()}}
+ ul.addEventListener('click',function(e){var b=e.target.closest('button');if(b)pokaz(+b.dataset.i)});
+ document.querySelectorAll('[data-punkt]').forEach(function(a){a.addEventListener('click',function(){var i=+a.dataset.punkt;if(a.getAttribute('href')==='#mapa-zdarzen')setTimeout(function(){pokaz(i)},500)})});
+ function laduj(){
+  var css=document.createElement('link');css.rel='stylesheet';css.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(css);
+  var s=document.createElement('script');s.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';s.onload=function(){
+   var el=document.getElementById('mapa');el.innerHTML='';
+   mapa=L.map(el,{scrollWheelZoom:false}).setView([50.9330,21.3850],13);
+   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(mapa);
+   P.forEach(function(p,i){var z=L.marker(p.ll,{icon:ikona(p.nowy),zIndexOffset:p.nowy?1000:0}).addTo(mapa).bindPopup('<b>'+p.t+'</b><br>'+p.k+' &middot; '+p.m+'<br><a href="'+p.h+'">Przejdź do wpisu</a>');z.on('click',function(){ul.querySelectorAll('button').forEach(function(b){b.classList.toggle('akt',+b.dataset.i===i)})});zn.push(z)});
+   mapa.fitBounds(L.latLngBounds(P.map(function(p){return p.ll})).pad(.25));
+  };document.body.appendChild(s);
+ }
+ var el=document.getElementById('mapa');
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();laduj()}},{rootMargin:'400px'});io.observe(el)}else laduj();
+});
+</script>
+</body>
+</html>
